@@ -304,8 +304,7 @@ def render_field_officer_view(post_id_param):
         target_lon = float(post_info["Longitude"])
         allowed_radius = float(post_info.get("Allowed_Radius_m", 40))
 
-        st.info(f"**Checkpoint:** {post_name} (`{post_id_clean}`)  
-**Zone:** {zone_name}")
+        st.info(f"**Checkpoint:** {post_name} (`{post_id_clean}`)  | **Zone:** {zone_name}")
 
         # Persistent 12-hour session check via cookies
         today_str = get_ist_now().strftime("%Y-%m-%d")
